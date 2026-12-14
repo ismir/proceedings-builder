@@ -107,3 +107,11 @@ venv.bak/
 *.bak
 *.aux
 *.log
+
+# CMT source exports for 2026 - contain author emails and full review text.
+# Never commit to this public repo. (The sanitizer script lives in
+# 2026_Proceedings_ISMIR/scripts/sanitize_cmt_exports.py.)
+_source_2026/
+
+# 2026 attendee brochure (separate deliverable, kept local only)
+brochure/

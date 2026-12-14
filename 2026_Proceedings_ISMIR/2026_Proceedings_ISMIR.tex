@@ -1,0 +1,158 @@
+% ISMIR 2026 Proceedings
+
+\documentclass[dvipsnames]{ismirproc}
+\usepackage{CJKutf8}
+% Greek letters in author/reviewer names (e.g. Καλιακάτσος-Παπακώστας)
+\usepackage{textalpha}
+\usepackage{tikz}
+
+% Full title for imprint
+\newcommand*{\proctitle}{Proceedings of the 27th International Society for Music Information Retrieval Conference, Abu Dhabi, United Arab Emirates, November 8--12, 2026}
+
+% Shorter title for running headers
+\newcommand*{\procshort}{Proceedings of the 27th ISMIR Conference, Abu Dhabi, UAE, November 8--12, 2026}
+
+\begin{document}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Front pages
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\pagestyle{empty}
+% include first page without headers
+\pagenumbering{gobble}
+% ---------------------------------------------------------------------
+% COVER -- the attendee-brochure front cover (brochure/cover2/front.jpg,
+% copied to external/2026_Cover.jpg), full bleed (2026-11-14). The artwork
+% already carries the conference name, dates and place; the overlay adds
+% "Proceedings" (as on the 2025 cover) in white in the clear band above the
+% dates (the "(Preliminary Draft)" notice at the foot was removed for the
+% final version, 2026-12-06). The art is 0.703:1 and A4 0.707:1, so filling the
+% width trims about 1 mm from top and bottom.
+% ---------------------------------------------------------------------
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \node at (current page.center) {\includegraphics[width=\paperwidth]{external/2026_Cover.jpg}};
+  \node[text=white, font=\sffamily\bfseries\fontsize{26}{32}\selectfont]
+    at ([yshift=5.8cm]current page.south) {Proceedings};
+\end{tikzpicture}%
+\null
+\clearpage
+\input{imprint.tex}
+
+\frontmatter
+
+\titleformat*{\section}{\sffamily\bfseries\centering\Huge}
+\titleformat*{\subsection}{\sffamily\bfseries\centering\LARGE}
+\cleardoublepage
+\input{logos.tex}
+%\titleformat*{\chapter}{\sffamily\bfseries\huge} % format ToC as section
+% \raggedright: justified headings stretch to the full measure, which pushed
+% long tutorial titles (e.g. T4) hard against the right margin.
+\titleformat*{\section}{\sffamily\bfseries\huge\raggedright}
+\titleformat*{\subsection}{\sffamily\bfseries\Large\raggedright}
+\titlespacing{\paragraph}{0pt}{0pt}{1ex}
+
+\cleardoublepage
+\pagestyle{fancy}
+\input{organizers.tex}
+
+\cleardoublepage
+\input{committee.tex}
+
+\cleardoublepage
+\input{awards.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Preface
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% 2026 preface from the General Co-Chairs, added 2026-12-02 (removed
+% 2026-11-09 while preface.tex still held the 2025 text).
+\cleardoublepage
+\input{preface.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Table of contents
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\cleardoublepage
+\renewcommand{\contentsname}{Table of Contents}
+\begin{spacing}{1.175}
+\tableofcontents
+\end{spacing}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Start Page Numbers
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\mainmatter
+
+% Chapter divider layout
+\titleclass{\chapter}{page}
+\titleformat
+    {\chapter} % command
+    [display] % shape
+    {\sffamily\bfseries\Huge} % format
+    {\raggedleft {\chaptername} \thechapter} % label
+    {0pt} % sep
+    {\thispagestyle{empty}\raggedleft} % before-code
+    [{\titlerule[2pt]\printsessionchairs}] % after-code
+\titlespacing*{\chapter}{0pt}{7.2cm}{0pt}
+
+% Session chairs on each "Papers -- Session N" divider, under the title rule
+% (not in the table of contents). Data in sessionchairs.tex; papers.tex (and
+% scripts/templates/papers.tex) calls \sessionchairs{Session N} just BEFORE
+% \chapter*, and the chapter after-code prints it -- text placed after
+% \chapter* would land on a page of its own (chapter is a page class).
+% Layout (right-aligned under the rule): "Onsite: Name (Affiliation)" and
+% "Online: Name (Affiliation)" under a "Session Chairs" heading.
+\newcommand{\setsessionchairs}[5]{%
+  \expandafter\def\csname chairsonsite@#1\endcsname{#2 (#3)}%
+  \expandafter\def\csname chairsonline@#1\endcsname{#4 (#5)}}
+\newcommand{\currentchairs}{}
+\newcommand{\sessionchairs}[1]{\gdef\currentchairs{#1}}
+\newcommand{\printsessionchairs}{%
+  \ifcsname chairsonsite@\currentchairs\endcsname
+    \par\vspace*{1.2cm}%
+    {\normalfont\normalsize\sffamily\raggedleft
+     {\large\bfseries Session Chairs\par}\vspace{3mm}%
+     Onsite: \csname chairsonsite@\currentchairs\endcsname\par\vspace{1mm}%
+     Online: \csname chairsonline@\currentchairs\endcsname\par}%
+  \fi
+  \gdef\currentchairs{}}
+\input{sessionchairs.tex}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Keynote Talks
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Front-matter programme sections, one file each so the order is set here.
+% (The pre-conference workshop and satellite-event sections were removed
+% 2026-11-02 at the Publication Chair's request; preconference.tex and
+% satellite.tex are kept on disk but no longer included.)
+\cleardoublepage
+\input{keynotes.tex}
+
+\cleardoublepage
+\input{tutorials.tex}
+
+\cleardoublepage
+\input{specialsessions.tex}
+
+\cleardoublepage
+\input{musicprogram.tex}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Papers & Sessions
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\cleardoublepage
+\input{papers.tex}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Author Index
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\backmatter
+\cleardoublepage
+\chapter*{Author Index}
+\begin{multicols}{2}\raggedcolumns
+\printauthorindex
+\end{multicols}
+
+\end{document}
