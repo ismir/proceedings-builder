@@ -1,0 +1,26 @@
+% Arabic words for the front matter, typeset with LuaLaTeX and included as
+% vector PDFs by the pdfLaTeX main document, which cannot set Arabic itself.
+% Rebuild with ./make.sh after editing.
+%
+% Fonts (SIL Open Font License, in fonts/, from the Noto project,
+% https://github.com/notofonts/arabic): Noto Naskh Arabic for running text,
+% Noto Sans Arabic Bold for the sans-serif section headings. These set
+% words flat on the baseline, in proportion to Latin capitals; Amiri (tried
+% first) stacks letter pairs such as tha-ra calligraphically, which floats
+% above the Latin baseline.
+%
+% Each page is one word at 10pt, inside a fixed 12pt-high / 5pt-deep strut,
+% so every snippet has the same box and \arabicword in ismirproc.cls can
+% align it on the baseline of the surrounding text.
+\documentclass[varwidth,border=0pt,multi=snip]{standalone}
+\usepackage{fontspec}
+\newfontfamily\naskh[Script=Arabic,Path=fonts/]{NotoNaskhArabic-Regular.ttf}
+\newfontfamily\sansbold[Script=Arabic,Path=fonts/]{NotoSansArabic-Bold.ttf}
+\newenvironment{snip}{}{}
+\newcommand{\word}[2]{%
+  \begin{snip}{#1\textdir TRT\vrule height 12pt depth 5pt width 0pt #2}\end{snip}}
+\begin{document}
+\word\naskh{أثر}       % page 1: athar, running text and TOC
+\word\sansbold{أثر}    % page 2: athar, section heading
+\word\naskh{مجلس}      % page 3: majlis
+\end{document}

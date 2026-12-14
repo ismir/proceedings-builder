@@ -1,0 +1,13 @@
+% ISBN 978-1-7327299-6-4 as an EAN-13 barcode (GS1 package, OCR-B digits),
+% for the imprint page. Rebuild: pdflatex isbn_9781732729964.tex
+
+\documentclass[border=1mm]{standalone}
+\usepackage{GS1}
+\usepackage{ocr}
+\GSSetup{ocrb=true,module_height=22.85mm}
+\begin{document}
+\begin{tabular}{@{}c@{}}
+{\ocrfamily\fontsize{9}{10}\selectfont ISBN 978-1-7327299-6-4}\\[-0.5mm]
+\EANBarcode{9781732729964}
+\end{tabular}
+\end{document}

@@ -1,0 +1,162 @@
+% ---------------------------------------------------------------------
+% Music Program -- REAL 2026 content.
+% Works and creators from https://ismir2026.ismir.net/music (pulled 2026-10-24);
+% introduction and programme notes from
+% 2026-10-25_music_program.docx supplied by the Music Program Chairs.
+% MU8 author line as the Music Program Chair asked (2026-11-09): names only.
+% Track / live / online tags removed (Publication Chair, 2026-11-09).
+% Author affiliations (2026-11-10), printed only where known: from the
+% authors (Jad Al Masri: Motif; Rabih Al Masri, added last at Jad's request as
+% co-composer: Artist/Composer) or the submission materials (Choral: the three
+% Domspatzen students; ATHAR proposal / review sheet: GUST, department and
+% country dropped; Vessel: Concert Principles Inc. (Publication Chair
+% 2026-11-16; the proposal gave "Concert Principles Inc. / Nafas")); Dannenberg CMU (committee); Sidiq NYU Abu Dhabi (Publication Chair 2026-11-12; was "Independent Artist", Jad, for
+% now); Hashemnezhad as he gave it; Hujairi as in the Majlis. Others pending.
+% Order and the "Maqam & the Machine" abstract follow the website's
+% MU1--MU8 listing (re-pulled 2026-11-09), as do "Martín Loyato" and the
+% paragraph breaks.
+%
+% Time (Mon 9 Nov, 20:00--22:00) from the final attendee brochure (2026-11-02).
+%
+% The chairs' document gives the first work's title as "ATHAR (Athar, in
+% Arabic script): Voices in Passage". The Arabic is set with \arabicword
+% (snippets in arabic/, built by LuaLaTeX); the PDF bookmark omits it.
+% ---------------------------------------------------------------------
+\clearpage
+% Proofreading 2026-12-06: editorial text and performance-specific sentences
+% put in the past tense (the conference is over); descriptions of how each
+% work functions stay in the authors' present tense.
+\section*{Music Program}
+\addcontentsline{toc}{section}{\texorpdfstring{\textbf{Music Program}}{Music Program}}
+
+This year's music program encouraged submissions that use MIR technologies to build bridges across cultures, especially works that connect musical practices in the UAE, the Gulf, and the broader Arab world with those from elsewhere.
+
+MIR technologies include techniques for real-time MIR analysis with sonic or visual outputs; tools for creating or exploring novel timbres and sonic spaces; MIR-driven interactive systems that respond to performers or audiences; musical interfaces that use MIR techniques to control performances; compositions generated or structured using MIR algorithms; improvisational frameworks guided or enhanced by real-time MIR; and interfaces that enable remote or distributed collaboration.
+
+Two submission tracks were proposed. In the first, the General track, performances were selected, as in previous years, based on recordings of existing works. In the new Collaborative track, performances were selected based on project proposals for collaborations with local artists. A list of potential local musician collaborators from the UAE and the region, along with example ideas for collaborations, was provided.
+
+The final selection was based on the works' alignment with the program theme of building bridges across cultures, the requirement that performances be presented live, either onsite or online, and the quality, originality, and feasibility of the proposed performances.
+
+Eight contributions were selected. Each performance followed a lecture-concert format: a brief explanation of the work and its MIR components, followed by the performance and a short audience Q\&A.
+
+\medskip
+\noindent\textit{Geoffroy Peeters, Ghazi Al-Mulaifi, Juan Sierra}\\
+\textit{Music Program Chairs}
+
+\textbf{Time:} Monday, November 9, 20:00--22:00 GST (UTC+4)
+
+\subsection*{Choral meets Machine Learning --- AI-Generated Gregorian Chant, Sung by the Regensburger Domspatzen}
+\addcontentsline{toc}{subsection}{Choral meets Machine Learning --- AI-Generated Gregorian Chant, Sung by the Regensburger Domspatzen\texorpdfstring{\\\textit{Andreas Haberl, Benedikt Dolderer, Alexander Röhrl, Valentin Raab, Lukas Zapf, Sophia Hemmert, Tamás Nemes}}{}}
+
+\textbf{Authors:} Andreas Haberl (Gymnasium der Regensburger Domspatzen), Benedikt Dolderer (Gymnasium der Regensburger Domspatzen), Alexander Röhrl (Gymnasium der Regensburger Domspatzen), Valentin Raab (Gymnasium der Regensburger Domspatzen), Lukas Zapf (Gymnasium der Regensburger Domspatzen), Sophia Hemmert (Gymnasium der Regensburger Domspatzen), Tamás Nemes (Gymnasium der Regensburger Domspatzen)
+
+Gregorian chant is one of the oldest forms of sacred Western music. It is monophonic, modal, and free of meter. Its roots reach back well before the year 800, and it was passed on orally long before any notation was recorded. While chant continues to be actively practiced to this day, much of its repertoire survives only in damaged or fragmentary sources, and new chant is rarely composed. Generative artificial intelligence is often discussed as a threat to cultural practices. This project explores the opposite use: machine learning to preserve a tradition, extend it, and restore a tradition when other methods are not possible.
+
+The Regensburger Domspatzen, founded in 975, are the oldest boys' choir in the world. Their singers learn and perform Gregorian chant from the age of ten. The ten-minute lecture-concert opened with a brief introduction to chant and the methodology of the research. An a cappella schola of the Domspatzen sang a historical antiphon as a reference, followed by examples of both AI-generated chant composition and AI-assisted chant restoration. \textit{Loquentes vobis}, a hymn generated entirely by the model trained by the singers, demonstrates how music-theoretical paradigms can be incorporated into the generation process. Since its creation, it has been sung by choirs in Japan and several European countries. \textit{Hic est beatissimus}, a responsory to St.\ John the Evangelist, was found on a torn parchment fragment dating from around 1300 and is now preserved at the Episcopal Central Library in Regensburg, Germany. The model completed the melody where the parchment breaks off, allowing for its first consistent performance in over 700 years.
+
+Training draws on two sources: approximately 9,000 chants from GregoBase and around 38,000 melodies from CantusCorpus. A Transformer is trained on this data to generate new chants in a chosen mode. However, prediction alone does not guarantee stylistic fidelity, so explicit rules govern the generation process. A melisma parameter shifts the output between syllabic and melismatic, and the model determines where the melismas fall. The target surprise, adjusted by the sampling temperature, determines how conventional or adventurous a melody is. A lexicon of cadence formulas, mined from the training data per mode, guides the final syllables, and a piece may only end on the finalis. The performance bridges the gap between a millennium-old tradition and generative models, spanning time rather than geography.
+
+\noindent Project website: \url{https://choral-meets-machine-learning.de}
+
+\subsection*{Inflection Reflection}
+\addcontentsline{toc}{subsection}{Inflection Reflection\texorpdfstring{\\\textit{Roger B. Dannenberg}}{}}
+
+\textbf{Author:} Roger B.\ Dannenberg (Carnegie Mellon University)
+
+``Inflection Reflection'' is an interactive improvisation for trumpet and computer that explores real-time music processing using deep learning. At the core of the work is a VAE that is trained on (symbolic) jazz solo transcriptions from the Weimar Jazz Database. The VAE creates responses to live input. At times, a Markov Model, trained on the same dataset, generates candidate harmonies, and the program selects from the most likely candidates based on their compatibility with melodic lines produced by the VAE. In addition, another neural network runs a style classifier that identifies playing styles based on labeled examples of my own playing. The neural network components are just a part of the overall work, which also uses a combination of rules and random selection to vary textures, instruments, rhythm, tempo and operate audio effects applied to the live trumpet sounds. Thus, the piece draws upon a rich history of developments in AI and music creation by Hiller and Isaacson, Xenakis, Lewis, Rowe, and others, while looking to the future with its use of machine learning. There is no over-arching composition or plan, making it less of a narrative and more of a spontaneous dialog. Although intended as an abstract work, its often chaotic and unpredictable nature is undoubtedly a reflection of the age in which we live, and the title references the current upheaval of democracy in the United States. This work is implemented in Arco, a real-time audio processing framework. Arco uses a real-time message-passing system, O2, to organize several threads and processes for very low-latency audio processing, real-time music control, and neural network inferencing in PyTorch.
+
+\subsection*{Maqam \& the Machine: Live Analysis of Arabic Modal Performance}
+\addcontentsline{toc}{subsection}{Maqam \& the Machine: Live Analysis of Arabic Modal Performance\texorpdfstring{\\\textit{Jad Al Masri, Layth Sidiq, Rabih Al Masri}}{}}
+
+\textbf{Authors:} Jad Al Masri (Artist/Composer/Researcher, Motif), Layth Sidiq (New York University Abu Dhabi), Rabih Al Masri (Artist/Composer)
+
+Maqam \& the Machine placed a prototype maqam-analysis system on stage with the musicians it tries to describe, and asked them to judge it in public.
+
+Violinists Jad Al Masri and Layth Sidiq performed a four-minute arrangement of \textit{The Disaster 5}, an original composition by Jad and his father, Rabih Al Masri, that moves through several maqamat. The music lasted four minutes; the remaining six were given to the analysis and the musicians' response.
+
+Each violin is close-miked on its own channel. On pre-selected solo phrases, the system tracks pitch with two independent pitch trackers, keeps only the moments where they agree, and builds a fine-grained picture of the pitches each player actually uses. It compares that picture with reference pitch profiles for each maqam, then projects ranked candidate maqamat with confidence.
+
+Then the musicians responded. The audience saw what the system heard, and heard two practitioners explain what it got right, what it missed, and where their understanding of maqam goes beyond its categories. The question is not only whether a machine can name a maqam, but what becomes visible when its interpretation is placed before the people whose practice it is meant to represent.
+
+\subsection*{AI as an Artistic Partner: Human--AI Co-creation Beyond Western Musical Frameworks}
+\addcontentsline{toc}{subsection}{AI as an Artistic Partner: Human--AI Co-creation Beyond Western Musical Frameworks\texorpdfstring{\\\textit{Amir Hashemnezhad}}{}}
+
+\textbf{Author:} Amir Hashemnezhad (Independent Researcher and Musician)
+
+\textbf{Artistic Concept.}
+Artificial intelligence has rapidly become part of contemporary music-making, yet most AI-assisted creative systems have been developed using predominantly Western musical traditions. This lecture-performance explores an alternative perspective by demonstrating how AI-generated musical material can become the basis for composition and improvisation within Iranian classical music.
+
+Rather than treating AI as an autonomous composer, the performance presents AI as an artistic partner that generates musical possibilities. These outputs are not considered finished works but creative prompts that are critically evaluated, interpreted and transformed through human musicianship. By combining AI-generated material with the improvisational practices of Iranian classical music, the performance highlights the continuing role of artistic judgement, cultural knowledge and performer agency within computational creativity.
+
+\textbf{Program Notes.}
+The performance consists of two complementary examples of human--AI co-creation.
+
+The first presents an original composition developed from an AI-generated musical phrase. After briefly introducing the creative workflow, the audience hears the original generated material before experiencing how it has been transformed through musical interpretation, ornamentation and compositional development into a complete artistic work for Santour.
+
+The second example explores a more immediate form of collaboration. A different AI-generated musical phrase serves as the starting point for a live improvisation in which the performer responds spontaneously using the modal language, expressive gestures and performance practices of Iranian classical music. Rather than reproducing the generated material, the improvisation demonstrates how AI-generated ideas can stimulate new musical directions while remaining grounded in human creativity and cultural practice.
+
+Together, these two approaches illustrate AI as both a compositional catalyst and an improvisational partner.
+
+\textbf{MIR Technology.}
+The performance is informed by practice-based research exploring AI-assisted music generation in Iranian classical music.
+
+A generative deep-learning system was trained on a curated collection of solo performances from the Iranian modal tradition. Rather than generating complete musical works, the system produces short musical phrases that function as creative material for artistic development. The MIR component therefore extends beyond algorithmic generation to include dataset curation, computational modelling, critical listening, artistic selection and live interpretation.
+
+Instead of evaluating AI solely through autonomous generation, the performance proposes a collaborative workflow in which computational outputs become part of an ongoing dialogue between machine learning and human musical expertise.
+
+\subsection*{Morphesis --- Distributed MIR Performance for Audience Smartphones}
+\addcontentsline{toc}{subsection}{Morphesis --- Distributed MIR Performance for Audience Smartphones\texorpdfstring{\\\textit{Lorenzo Ballerini}}{}}
+
+\textbf{Author:} Lorenzo Ballerini (Conservatory A. Scontrino of Trapani)
+
+Morphesis is a distributed audiovisual performance in which audience smartphones collectively form an evolving sonic ecosystem through local acoustic perception and Music Information Retrieval (MIR). By accessing a web page, each participant's smartphone becomes an autonomous audiovisual node that continuously analyzes its surrounding acoustic environment using low-level MIR descriptors. These locally extracted features are exchanged across the network, influencing sound synthesis and visual generation while preserving each device's autonomous perception of the shared space.
+
+The performance is structured as a distributed organism composed of the audience's smartphones and a shared loudspeaker system. While smartphones respond to their immediate acoustic environment, the loudspeaker system continuously transforms the global sound field, generating new listening conditions that affect all devices simultaneously. Collective audiovisual behavior emerges from the interaction between global acoustic transformations and distributed local perception rather than from centralized control.
+
+The performer establishes the behavioral rules of the system, introduces sonic material, and shapes the shared acoustic environment without fully determining the resulting evolution. Audience members participate by hosting their devices within the organism, where their position, movement, proximity to others, and local acoustic conditions continuously influence the evolving composition.
+
+By combining distributed MIR, networked interaction, and audience participation, Morphesis proposes a performance in which sound, image, and spatial organization emerge through the continuous reorganization of relationships between autonomous perceptual agents.
+\subsection*{ATHAR (\arabicword{athar-bold}): Voices in Passage --- A MIR-Mediated Audiovisual Collaboration}
+\addcontentsline{toc}{subsection}{ATHAR\texorpdfstring{ (\arabicword{athar})}{}: Voices in Passage --- A MIR-Mediated Audiovisual Collaboration\texorpdfstring{\\\textit{Martín Loyato, Hasan Hujairi, Ziad Salem}}{}}
+
+\textbf{Authors:} Martín Loyato (Gulf University for Science and Technology), Hasan Hujairi (Independent Scholar/Artist), Ziad Salem (Gulf University for Science and Technology)
+
+ATHAR (\arabicword{athar}): Voices in Passage is an interdisciplinary live audiovisual collaboration between composer-improviser Martín Loyato and artist-musician Hasan Hujairi, with MIR development by Dr.\ Ziad Salem. \textit{Athar}, an Arabic word meaning ``trace'' or ``the mark left behind,'' reflects the central idea of the work: the traces created by migration, memory, language, place, and artistic encounter. Bringing together original music, improvisation, multilingual poetry, electronic sound, real-time Music Information Retrieval (MIR), and generative visual art, ATHAR explores how these traces can be heard, transformed, and made visible.
+
+Live brass, winds, oud, voice, percussion, electronics, and prerecorded material are analyzed in real time through complementary MIR approaches. Performer-specific recognition is used for recurring instrumental sources in Loyato's sound world, while broader audio-feature analysis responds to acoustic and processed materials. Features such as loudness, register, duration, attack, brightness, density, and timbral quality influence the generation of visual marks.
+
+Rather than functioning as a conventional audio visualizer, the system creates persistent visual traces that accumulate gradually throughout the performance. Sounds contribute shapes, textures, and gestures to an evolving canvas, allowing the image to retain a visual memory of what has already occurred.
+
+A poem written by Martín Loyato, presented in Spanish, English, and Arabic through live and prerecorded voices, serves as a structural and narrative thread throughout the work. It helps shape the progression of the performance and carries aspects of its story while interacting with improvisation, prerecorded music, electronic transformation, and the evolving visual field.
+
+ATHAR culminates in a finished visual artwork generated through the performance itself. Conceived as an integral part of the work rather than a temporary visualization, the accumulated image was to be printed after the performance as a tangible trace of that particular musical event.
+
+ATHAR is an ongoing practice-based research project, with this ISMIR performance representing its current stage of development in real-time sound analysis, visual mapping, and live audiovisual interaction.
+
+\subsection*{Sound \textbar{} Accord}
+\addcontentsline{toc}{subsection}{Sound \textbar{} Accord\texorpdfstring{\\\textit{Hongshuo Fan, Lynn Vartan}}{}}
+
+\textbf{Authors:} Hongshuo Fan (Texas A\&M University), Lynn Vartan (Texas A\&M University)
+
+Sound \textbar{} Accord is an audiovisual work for vibraphone, machine listening, live electronics, and generative visuals. Created by Hongshuo Fan in collaboration with percussionist Lynn Vartan, it explores how musical relationships emerge through listening, interpretation, and adjustment. ``Accord'' names an encounter that allows for ambiguity and divergence, rather than requiring musician and machine to agree.
+
+The collaboration began with eight broad sonic-behavior concepts proposed by Fan. Vartan translated these ideas into vibraphone techniques, exploring their possibilities through recorded examples and variations. This exchange shaped both the system's listening vocabulary and the musical character of the work. Preparing the machine-listening model became part of composing together: a process of discovering what a gesture could sound like and how it might invite a response.
+
+During performance, Vartan interprets a structured graphic score while the system generates electronic sound and visuals. Electronic responses become material for further listening, influencing her timing, phrasing, and choices. The audience hears isolated attacks expand into lingering resonance, bowed tones, shifting textures, and accumulating electronic layers, accompanied by generative visuals.
+
+Music information retrieval supports this interaction through Audio Gesture Recognition (AGR), a system developed by Fan and trained on Vartan's recorded examples to recognize instrument-specific sonic behaviors. These interpretations help shape the electronic responses without determining the whole performance. The work unfolds through the choices of both artists and the possibilities---and uncertainties---of the listening system.
+
+\subsection*{A Vessel for the Unwritten}
+\addcontentsline{toc}{subsection}{A Vessel for the Unwritten\texorpdfstring{\\\textit{L. Jenna Riashi Varga, Hasan Hujairi}}{}}
+
+\textbf{Authors:} L.\ Jenna Riashi Varga (Concert Principles Inc.), Hasan Hujairi (Independent Scholar/Artist)
+
+In 1932 the Congress of Arab Music convened in Cairo to determine how maqam would enter modern musical infrastructure. It recorded, collected, and commissioned reports. On the question of how maqam's intervals should be represented, a notation adequate to what performers actually do, it adjourned without a working standard.
+
+The question never closed. Every technology built since has inherited the same assumption: twelve tones, equal temperament, piano-key note targets. MIDI, DAWs, and transcription systems quantize the quarter tones and continuous inflections that carry maqam's meaning before a sound is made.
+
+This work reconvenes that question as a collaboration. Hasan Hujairi improvises a taqsim. Safina, a microtonal transcription system, listens and writes the line down as it is played, preserving pitch bends, ornaments, and direction-dependent intonation. The transcription is projected as microtonal MIDI notation and voiced back into the room. Hujairi answers it: accepting the rendering, correcting it, or playing against it where the machine has misheard. That exchange is the form of the piece, and authority over what counts as faithful rests with the performer, not the system.
+
+MIR here is mediation, not generation. In a pilot comparison, conventional twelve-tone accuracy measures rated a widely used baseline well while it retained roughly a fifth of the quarter tones in the source. Safina preserved nearly all. Those metrics cannot see the intervals that carry the meaning, which is the methodological problem the piece stages.
+
+A faithful written record is also working material. The same transcription arrives as DAW-usable microtonal MIDI: what was played can be studied, taught, composed with, and produced, in maqam or in any tuning system the twelve-tone grid cannot hold.

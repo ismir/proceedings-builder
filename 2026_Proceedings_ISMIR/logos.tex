@@ -1,0 +1,116 @@
+% =====================================================================
+% 2026 sponsors, strategic partners and innovation partner, over two facing
+% pages (2026-11-10): sponsors on page i, partners on page ii, which was the
+% blank verso before -- so the page count is unchanged.
+% EventLabs (Innovation Partners on the website, added 2026-11-09; logo
+% from the website, trimmed) gets 0.55 x the partner area (smaller, as
+% requested 2026-11-09).
+%
+% Logos, tiers and relative sizes follow the attendee brochure
+% (brochure/sponsors.tex, from https://ismir2026.ismir.net/meet-the-sponsors):
+% every logo in a tier gets the same visible area, and the area steps down
+% by tier, so a higher tier is always larger and logos within a tier look
+% evenly weighted whatever their shape. The files in logos/2026/ are the
+% brochure's, trimmed to their artwork (no white margins), which the rule
+% relies on.
+%
+% \logoscale multiplies every area. The brochure's A5 text block is 122mm
+% wide against 172mm here; the full linear factor (1.41, area x2) is used
+% now that sponsors and partners have a page each -- ratios between sponsor
+% tiers are exactly the brochure's.
+%
+% ChatSign Technology (Gold, added 2026-11-30): on the website since the
+% brochure; logo from the website ("Logo Black.png"), trimmed. Re-checked the
+% other logos against the website the same day: all unchanged. The website's
+% new "Donors" section (Shuqi Dai) is shown by name after the Innovation
+% Partner (Publication Chair 2026-11-30), unlike the brochure.
+%
+% ACRCloud (373 x 56 px after trimming) and ADCM (255 x 129 px) are too
+% low-resolution to print well; ask for vector artwork before printing.
+% =====================================================================
+\newcommand{\logoscale}{2}
+% \logo[factor]{area in mm^2}{file}: scale to the given area (times the
+% optional factor and \logoscale), keeping aspect ratio, centred on the
+% row's middle line. The factor evens out logos that look heavier than
+% their area, such as solid bold wordmarks.
+\newcommand{\logo}[3][1]{%
+  \sbox0{\includegraphics[height=10mm]{#3}}% measure at a safe size
+  \pgfmathsetmacro\logoaspect{\wd0/\ht0}%
+  \pgfmathsetmacro\logowidth{sqrt(\logoscale*#1*#2*\logoaspect)}%
+  \raisebox{-0.5\height}{\includegraphics[width=\logowidth mm]{#3}}}
+\newcommand{\platinumarea}{1200}
+\newcommand{\goldarea}{360}
+\newcommand{\silverarea}{320}
+\newcommand{\bronzearea}{150}
+% partners have their own page, so they are shown larger than in the
+% brochure (where partner = bronze), but still below silver
+\newcommand{\partnerarea}{250}
+
+\newcommand{\tier}[1]{%
+  \par\vspace{5mm}{\centering\rule[0.6ex]{15mm}{0.4pt}\quad
+  \textbf{\large #1}\quad\rule[0.6ex]{15mm}{0.4pt}\par}\vspace{4.5mm}}
+
+\newlength{\tiergap}\setlength{\tiergap}{14mm}
+
+\section*{Sponsors}
+
+{\centering We are deeply grateful to our sponsors for supporting ISMIR 2026.\par}
+
+% \tiergap separates the tiers on both pages. 14mm spreads the sponsors over
+% the whole page (measured 2026-11-10: natural height 477pt of 680pt, /5);
+% the partners page uses the same gap and leaves the rest blank at the bottom.
+\vspace{\tiergap}
+\tier{Platinum}
+{\centering
+\logo{\platinumarea}{logos/2026/Moises.png}\par}
+
+\vspace{\tiergap}
+\tier{Gold}
+{\centering
+\logo{\goldarea}{logos/2026/Adobe.png}\hspace{10mm}%
+\logo{\goldarea}{logos/2026/Anghami.png}\hspace{10mm}%
+\logo{\goldarea}{logos/2026/ChatSign.png}\par}
+
+\vspace{\tiergap}
+\tier{Silver}
+{\centering
+\logo{\silverarea}{logos/2026/GoogleDeepMind.png}\par}
+
+\vspace{\tiergap}
+\tier{Bronze}
+{\centering
+\logo[0.7]{\bronzearea}{logos/2026/ACRCloud.png}\hspace{9mm}%
+\logo{\bronzearea}{logos/2026/AudibleMagic.png}\hspace{9mm}%
+\logo{\bronzearea}{logos/2026/ByteDance.jpg}\par
+\vspace{10mm}
+\logo{\bronzearea}{logos/2026/Klang.png}\hspace{14mm}%
+\logo{\bronzearea}{logos/2026/PiaScore.png}\par}
+\vfill
+
+\clearpage
+\section*{Partners}
+
+{\centering We thank our partners for working with us to bring ISMIR 2026 to Abu Dhabi.\par}
+
+\vspace{\tiergap}
+\tier{Strategic Partners}
+{\centering
+\logo{\partnerarea}{logos/2026/ADCM.png}\hspace{10mm}%
+\logo{\partnerarea}{logos/2026/AbuDhabiTourism.png}\hspace{10mm}%
+\logo{\partnerarea}{logos/2026/MBZUAI.jpg}\par
+\vspace{10mm}
+\logo{\partnerarea}{logos/2026/MASC.png}\hspace{12mm}%
+\logo{\partnerarea}{logos/2026/NYUAD.png}\hspace{12mm}%
+\logo{\partnerarea}{logos/2026/ZayedUniversity.png}\par}
+
+\vspace{\tiergap}
+\tier{Innovation Partner}
+{\centering
+\logo[0.55]{\partnerarea}{logos/2026/EventLabs.png}\par}
+
+% donor (website "Donors" section): name only, no photo (Publication Chair
+% 2026-11-30)
+\vspace{\tiergap}
+\tier{Special Thanks to Our Donor}
+{\centering\large Shuqi Dai\par}
+\vfill

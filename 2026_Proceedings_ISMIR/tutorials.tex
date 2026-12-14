@@ -1,0 +1,83 @@
+% =====================================================================
+% 2026 content, from https://ismir2026.ismir.net/tutorials
+% Re-pulled 2026-10-06: the page now publishes the morning/afternoon split,
+% the presenters' own full abstracts (replacing the condensed summaries used
+% before), and presenter biographies. The bios are NOT reproduced here, to
+% match the 2025 format -- add them if the chairs want them.
+%
+% T1's presenter line changed: Sang-gil Lee (NVIDIA) replaced Keunwoo Choi.
+%
+% Times follow the final attendee brochure (2026-11-02): T1-T3 Sunday
+% 8 November 09:00-12:30, T4-T6 14:00-17:30, printed under each tutorial.
+%
+% NOTE: the page gives T1 two different titles -- "...Unlocks Music
+% Applications" in the accepted-titles list and "...Unlocks MIR Applications"
+% in the detail section. The accepted-titles wording is used here; confirm
+% with the presenters.
+% =====================================================================
+% Proofreading 2026-12-06: introduction in the past tense; tutorial
+% abstracts keep the presenters' original voice.
+\section*{Tutorials}
+\addcontentsline{toc}{section}{\texorpdfstring{\textbf{Tutorials}}{Tutorials}}
+
+% Section introduction added 2026-11-10 at the Publication Chair's request.
+The conference opened on Sunday, November 8, with six half-day tutorials: three
+in the morning and three in the afternoon. Presented by researchers from
+academia and industry, they ranged from an introduction to MIR from three
+perspectives to language modeling for music, deploying AI models in digital
+audio workstations, evaluating music foundation models, attribution in music
+AI, and music for learning. All times are GST (UTC+4).
+
+\subsection*{LLMs x Music: Scalable Language Modeling Unlocks Music Applications}
+\addcontentsline{toc}{subsection}{LLMs x Music: Scalable Language Modeling Unlocks Music Applications\texorpdfstring{\\\textit{Zachary Novack, Seungheon Doh, Huan Zhang, Yewon Kim, Sang-gil Lee}}{}}
+
+\textbf{Presenters:} Zachary Novack (Spotify), Seungheon Doh (Sony), Huan Zhang (Clefer Inc.), Yewon Kim (Carnegie Mellon University), Sang-gil Lee (NVIDIA)
+
+\textbf{Time:} Sunday, November 8, 09:00--12:30
+
+\textbf{Abstract:} Large language models (LLMs) are rapidly becoming a foundation for user-facing systems, with the potential to transform how people discover, understand, create, produce, perform, and learn music. Moving beyond a surface-level treatment of LLM usage, this tutorial offers an in-depth exploration of the capabilities that make these models particularly powerful for musical applications, showing how they can enable meaningful experiences for listeners, creators, performers, and learners. We first introduce the foundations of modern LLMs, from large-scale pretraining to instruction tuning and preference alignment. We then show how their core capabilities support agentic pipelines that reason, call specialized tools, and interact with environments. Next, we explore how LLMs connect information across audio, symbolic notation, score images, and textual metadata for music understanding. Building on these foundations, the tutorial emphasizes applications designed around the needs of music users: conversational recommendation for listeners; collaborative composition for creators; and personalized assessment, coaching, and interactive education for performers and learners. Participants will learn how the core capabilities of LLMs translate into practical applications for music users. The tutorial concludes by examining current limitations and promising directions for more capable, grounded, and musically meaningful systems.
+
+\subsection*{Bridging Music AI Research and Music Creation: How to Deploy AI Models to Digital Audio Workstations Using HARP}
+\addcontentsline{toc}{subsection}{Bridging Music AI Research and Music Creation: How to Deploy AI Models to Digital Audio Workstations Using HARP\texorpdfstring{\\\textit{Frank Cwitkowitz, Zhiyao Duan, Saumya Pailwan, Bryan Pardo, Huiran Yu}}{}}
+
+\textbf{Presenters:} Frank Cwitkowitz (University of Rochester), Zhiyao Duan (University of Rochester), Saumya Pailwan (Northwestern University), Bryan Pardo (Northwestern University), Huiran Yu (University of Rochester)
+
+\textbf{Time:} Sunday, November 8, 09:00--12:30
+
+\textbf{Abstract:} An overarching goal of MIR research is to develop tools for enhancing various kinds of musical experiences. However, there is still considerable technical friction between such technologies and the musicians and producers seeking to use them within their creative process. Open-source research deliverables (e.g., model weights and inference code) often require some degree of technical literacy to use, and this is typically beyond the preparation of most musicians and producers. At the same time, deploying such technologies into a standard music production workflow, which involves Digital Audio Workstations (DAWs) and plug-ins, typically requires software development expertise and effort which goes beyond the scope of most research projects. In recent years, we have been developing HARP, an open-source framework and application to streamline the process of deploying audio research models into the music production workflow. HARP integrates seamlessly with most DAWs and allows end-users to discover, access, and leverage AI for audio and music. Our companion package PyHARP can be used to wrap and deploy arbitrary Python inference code to HARP and supports a variety of models with any combination of audio, MIDI, and/or text inputs and outputs. This makes it possible for audio researchers to produce project deliverables that integrate into the music production workflow in a few simple steps, without the hassle of creating an entire DAW plugin from scratch. This tutorial aims to introduce HARP to the broader ISMIR community through live demonstrations and hands-on experience in using and deploying models to HARP. It is designed for MIR enthusiasts with diverse backgrounds, including researchers who may be interested in deploying their own models, musicians who wish to use cutting-edge AI tools as part of their creative process, and everyone in between.
+
+\subsection*{Introduction to Music Information Retrieval: Three Perspectives}
+\addcontentsline{toc}{subsection}{Introduction to Music Information Retrieval: Three Perspectives\texorpdfstring{\\\textit{Meinard Müller, Christof Weiß}}{}}
+
+\textbf{Presenters:} Meinard Müller (International Audio Laboratories Erlangen), Christof Weiß (University of Würzburg)
+
+\textbf{Time:} Sunday, November 8, 09:00--12:30
+
+\textbf{Abstract:} Music Information Retrieval (MIR) is an interdisciplinary field that develops computational methods for analyzing, organizing, retrieving, and understanding music. This tutorial introduces MIR from three complementary perspectives: signal processing, computational musicology, and education. From the signal processing perspective, we present the fundamental representations, concepts, and algorithms of MIR, covering both traditional signal processing techniques and modern machine learning methods. Topics include music synchronization, source separation, audio decomposition, and content-based retrieval, while highlighting connections between classical approaches and recent developments such as differentiable formulations and learning objectives based on spectral and hierarchical loss functions. From the computational musicology perspective, we demonstrate how MIR techniques can be used to investigate harmony, tonality, musical structure, style, and performance differences through cross-version comparison, large-scale corpus analysis, and musicological applications. From the educational perspective, we present MIR as a rich domain for teaching signal processing, machine learning, and data science, introducing recent educational resources, interactive notebooks, datasets, open-source software, and current research directions. The tutorial is designed for a broad audience, ranging from newcomers seeking an accessible introduction to MIR to researchers interested in connecting classical methods with recent advances in the field.
+
+\subsection*{Evaluating Music Foundation Models: From MIREX to Multimodal, Preference-Aware Benchmarking}
+\addcontentsline{toc}{subsection}{Evaluating Music Foundation Models: From MIREX to Multimodal, Preference-Aware Benchmarking\texorpdfstring{\\\textit{Yinghao Ma, Junyan Jiang, Yizhi Li, Weixiong Chen}}{}}
+
+\textbf{Presenters:} Yinghao Ma (Queen Mary University of London), Junyan Jiang (New York University Shanghai), Yizhi Li (University of Manchester), Weixiong Chen (Queen Mary University of London)
+
+\textbf{Time:} Sunday, November 8, 14:00--17:30
+
+\textbf{Abstract:} Recent progress in music foundation models, including music representation models, audio language models, multimodal instruction-following systems, and long-form music generation models, has created an urgent need for new evaluation methodologies. Traditional MIR evaluation has largely focused on task-specific metrics and benchmark datasets, while modern music foundation models require broader evaluation across representation quality, instruction following, multimodal alignment, musicality, and human preference. This tutorial introduces a unified view of music evaluation in the foundation model era. We begin by revisiting the role of evaluation in MIR through the lens of MIREX and related benchmark traditions, and discuss how these ideas can be extended to support faster iteration of music foundation models. We then cover evaluation for representation learning, using MARBLE and its later developments as examples of benchmark design for universal music audio representations. Next, we examine supervised fine-tuning and instruction-following evaluation for audio-LLMs, focusing on the design principles behind CMI-Bench 2.0 and the limitations of current generation-based evaluation for music. We further introduce evaluation metrics and reward-model benchmarks, including CMI-RewardBench, and discuss how such frameworks may inspire new MIREX-style tasks for music generation and multimodal systems. Finally, we outline future directions on how evaluation can support reinforcement-learning-based post-training, preference optimization, and tokenizer design for next-generation music models. This tutorial is intended for MIR researchers, machine learning practitioners, and newcomers interested in how evaluation can serve as a bridge between traditional music information retrieval and emerging foundation-model-based music systems. It aligns strongly with the ISMIR 2026 theme of ``Crossroads'' by connecting established MIR evaluation culture with new paradigms in generative and multimodal AI.
+
+\subsection*{Attribution in Music AI: Concepts, Systems, and Implications}
+\addcontentsline{toc}{subsection}{Attribution in Music AI: Concepts, Systems, and Implications\texorpdfstring{\\\textit{Jongpil Lee, Fabio Morreale, Wonil Kim, Joan Serrà, Yuki Mitsufuji}}{}}
+
+\textbf{Presenters:} Jongpil Lee (Neutune), Fabio Morreale (Sony AI), Wonil Kim (KAIST), Joan Serrà (Sony AI), Yuki Mitsufuji (Sony AI)
+
+\textbf{Time:} Sunday, November 8, 14:00--17:30
+
+\textbf{Abstract:} Generative AI is transforming how music is created, remixed, and consumed. While recent advances have greatly improved music generation, fundamental questions surrounding attribution, provenance, authorship, licensing, and revenue distribution remain unresolved. Existing approaches primarily rely on post-hoc analysis, including fingerprinting, version identification, sample identification, watermarking, and training-data attribution. Although effective in specific scenarios, these methods often provide only indirect evidence and have limited ability to explain increasingly complex generation processes involving remixing, style transfer, iterative editing, and AI agents. This tutorial introduces Attribution in Music AI as an emerging research area at the intersection of Music Information Retrieval (MIR), generative AI, copyright, and content provenance. It presents a unified framework spanning post-hoc attribution, attribution-by-design, component-level attribution, and copyright and interoperability frameworks. Participants will learn how attribution can become an integral part of modern music generation systems, supporting transparency, licensing, and interoperable rights management. The tutorial combines conceptual foundations with practical systems and demonstrations. Topics include audio fingerprinting, musical version identification, sample identification, training-data attribution, component-level attribution, AI music agents, multimodal attribution, DDEX, and current industry developments. Designed for researchers and practitioners in MIR, machine learning, audio processing, and generative AI, the tutorial provides an accessible introduction to attribution in music AI while highlighting future research directions and practical implications.
+
+\subsection*{Music for Learning: From Experimental Design to Multimodal Measurement}
+\addcontentsline{toc}{subsection}{Music for Learning: From Experimental Design to Multimodal Measurement\texorpdfstring{\\\textit{Ying Que, Xiao Hu, Fanjie Li, Ruilun Liu}}{}}
+
+\textbf{Presenters:} Ying Que (South China Normal University), Xiao Hu (University of Arizona), Fanjie Li (Vanderbilt University), Ruilun Liu (University of Hong Kong)
+
+\textbf{Time:} Sunday, November 8, 14:00--17:30
+
+\textbf{Abstract:} Music for Learning is an interdisciplinary research area at the intersection of Music Information Retrieval (MIR), education, psychology, and human-computer interaction. While MIR has made remarkable progress in music analysis, recommendation, and generation, less attention has been devoted to understanding how music influences learning processes and how MIR technologies can be designed and evaluated for educational applications. This tutorial presents a methodological framework for conducting human-centered research on music for learning, spanning controlled laboratory experiments, naturalistic field studies, multimodal data collection, measurements, and analysis. Participants will learn how MIR techniques can be used to characterize musical stimuli, and how these representations can be integrated with behavioral, subjective, and physiological measurements, especially eye tracking, electrodermal activity, heart-rate variability, and electroencephalography, to investigate learners' cognitive processes and affective responses. This tutorial further introduces practical considerations for experimental design, multimodal data collection, measurement, and modelling, illustrated through laboratory experiments, naturalistic field studies, and live Jupyter Notebook demonstrations. Designed for researchers and practitioners from both MIR and adjacent disciplines, the tutorial provides an accessible introduction to music for learning research while informing design implications for developing evidence-based, user-centered MIR technologies for the learning contexts.
